@@ -1,0 +1,414 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Men"
+    },
+    {
+      "id": 2,
+      "name": "Women"
+    },
+    {
+      "id": 3,
+      "name": "Bag"
+    },
+    {
+      "id": 4,
+      "name": "Shoes"
+    },
+    {
+      "id": 5,
+      "name": "Accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic T-Shirt",
+      "category": "Men",
+      "price": 129000,
+      "images": [
+        "/images/classic-shirt-1.jpg",
+        "/images/classic-shirt-2.jpg",
+        "/images/classic-shirt-3.jpg"
+      ],
+      "rating": 4.5,
+      "colors": [
+        "White",
+        "Grey",
+        "Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Kaos basic pria dengan bahan cotton premium yang nyaman dipakai sehari-hari.",
+      "specs_material": "100% Cotton Combed 30s, breathable, lightweight",
+      "shipping_returns": "Pengiriman 2-5 hari kerja. Gratis retur dalam 7 hari jika barang cacat.",
+      "reviews": [
+        {
+          "name": "Andi",
+          "rating": 5,
+          "comment": "Bahannya adem banget, cocok buat harian."
+        },
+        {
+          "name": "Budi",
+          "rating": 4,
+          "comment": "Fit nya pas, cuma pengiriman agak lama."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Floral Summer Dress",
+      "category": "Women",
+      "price": 249000,
+      "images": [
+        "/images/floral-summer-skirt.jpg"
+      ],
+      "rating": 4.7,
+      "colors": [
+        "Pink",
+        "Blue"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "description": "Dress wanita motif floral yang cocok untuk hangout dan liburan.",
+      "specs_material": "Polyester blend, soft touch, breathable",
+      "shipping_returns": "Pengiriman 2-4 hari kerja. Retur 7 hari.",
+      "reviews": [
+        {
+          "name": "Sinta",
+          "rating": 5,
+          "comment": "Lucu banget dipakai jalan-jalan!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Leather Sling Bag",
+      "category": "Bag",
+      "price": 319000,
+      "images": [
+        "/images/letter-bag-1.jpg",
+        "/images/letter-bag-2.jpg",
+        "/images/letter-bag-3.jpg"
+      ],
+      "rating": 4.6,
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "sizes": [
+        "All Size"
+      ],
+      "description": "Tas selempang kulit sintetis dengan desain minimalis dan elegan.",
+      "specs_material": "PU Leather, durable, water-resistant",
+      "shipping_returns": "Pengiriman 3-5 hari kerja.",
+      "reviews": [
+        {
+          "name": "Rina",
+          "rating": 5,
+          "comment": "Kualitasnya bagus, keliatan mahal."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Running Sneakers",
+      "category": "Shoes",
+      "price": 499000,
+      "images": [
+        "/images/running-sneakers.jpg"
+      ],
+      "rating": 4.8,
+      "colors": [
+        "White",
+        "Grey"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43"
+      ],
+      "description": "Sepatu sneakers ringan untuk olahraga maupun casual.",
+      "specs_material": "Mesh + Rubber sole, anti-slip",
+      "shipping_returns": "Pengiriman 2-3 hari kerja.",
+      "reviews": [
+        {
+          "name": "Doni",
+          "rating": 5,
+          "comment": "Nyaman dipakai lari!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Denim Jacket",
+      "category": "Men",
+      "price": 379000,
+      "images": [
+        "/images/denim-jacket.jpg"
+      ],
+      "rating": 4.4,
+      "colors": [
+        "Blue"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Jaket denim klasik dengan desain timeless.",
+      "specs_material": "Denim 12oz, durable",
+      "shipping_returns": "Retur 7 hari.",
+      "reviews": [
+        {
+          "name": "Rizky",
+          "rating": 4,
+          "comment": "Bagus, tapi agak berat."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "High Heels Elegant",
+      "category": "Women",
+      "price": 289000,
+      "images": [
+        "/images/high-heels.jpg"
+      ],
+      "rating": 4.6,
+      "colors": [
+        "Black",
+        "Nude"
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "description": "Sepatu heels elegan untuk acara formal.",
+      "specs_material": "Synthetic leather, rubber sole",
+      "shipping_returns": "Pengiriman 2-4 hari kerja.",
+      "reviews": [
+        {
+          "name": "Maya",
+          "rating": 5,
+          "comment": "Elegan banget dipakai ke pesta."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Casual Hoodie",
+      "category": "Men",
+      "price": 229000,
+      "images": [
+        "/images/casual-hoodie.jpg"
+      ],
+      "rating": 4.5,
+      "colors": [
+        "Grey",
+        "Black"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Hoodie casual nyaman untuk cuaca dingin.",
+      "specs_material": "Fleece cotton, warm & soft",
+      "shipping_returns": "Retur 7 hari.",
+      "reviews": [
+        {
+          "name": "Asep",
+          "rating": 5,
+          "comment": "Hangat dan nyaman!"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Mini Backpack",
+      "category": "Bag",
+      "price": 199000,
+      "images": [
+        "/images/mini-backpack.jpg"
+      ],
+      "rating": 4.3,
+      "colors": [
+        "Pink",
+        "Black"
+      ],
+      "sizes": [
+        "All Size"
+      ],
+      "description": "Tas ransel mini stylish untuk aktivitas ringan.",
+      "specs_material": "Canvas, lightweight",
+      "shipping_returns": "Pengiriman 2-5 hari.",
+      "reviews": [
+        {
+          "name": "Lina",
+          "rating": 4,
+          "comment": "Imut banget tasnya."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Silver Necklace",
+      "category": "Accessories",
+      "price": 99000,
+      "images": [
+        "/images/silver-necklace.jpg"
+      ],
+      "rating": 4.7,
+      "colors": [
+        "Silver"
+      ],
+      "sizes": [
+        "All Size"
+      ],
+      "description": "Kalung simple dengan desain minimalis.",
+      "specs_material": "Stainless steel, anti karat",
+      "shipping_returns": "Retur 7 hari.",
+      "reviews": [
+        {
+          "name": "Nina",
+          "rating": 5,
+          "comment": "Cantik dan simple."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Casual Sandals",
+      "category": "Shoes",
+      "price": 159000,
+      "images": [
+        "/images/casual-sandal.jpg"
+      ],
+      "rating": 4.2,
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "sizes": [
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "description": "Sandal santai untuk penggunaan sehari-hari.",
+      "specs_material": "Rubber + synthetic strap",
+      "shipping_returns": "Pengiriman 2-4 hari.",
+      "reviews": [
+        {
+          "name": "Tono",
+          "rating": 4,
+          "comment": "Nyaman dipakai jalan santai."
+        }
+      ]
+    },
+        {
+      "id": 11,
+      "name": "Formal Shirt Slim Fit",
+      "category": "Men",
+      "price": 199000,
+      "images": [
+        "/images/formal-shirt-slim-fit-1.jpg",
+        "/images/formal-shirt-slim-fit-2.jpg"
+      ],
+      "rating": 4.6,
+      "colors": [
+        "Brown",
+        "Blue"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Kemeja formal pria slim fit.",
+      "specs_material": "Cotton Oxford",
+      "shipping_returns": "Pengiriman 2-4 hari.",
+      "reviews": [
+        {
+          "name": "Bagas",
+          "rating": 5,
+          "comment": "Bagus banget"
+        }
+      ]
+    },
+       {
+      "id": 12,
+      "name": "Pleated Skirt",
+      "category": "Women",
+      "price": 179000,
+      "images": [
+        "/images/pleated-skirt-1.jpg", 
+        "/images/pleated-skirt-2.jpg", 
+        "/images/pleated-skirt-3.jpg", 
+        "/images/pleated-skirt-4.jpg"
+      ],
+      "rating": 4.5,
+      "colors": ["Black", "Beige"],
+      "sizes": ["S", "M"],
+      "description": "Rok plisket wanita.",
+      "specs_material": "Polyester",
+      "shipping_returns": "2-4 hari.",
+      "reviews": [{ "name": "Dewi", "rating": 5, "comment": "Bagus!" }]
+    },
+    {
+      "id": 13,
+      "name": "Baseball Cap",
+      "category": "Accessories",
+      "price": 89000,
+      "images": ["/images/baseball-cap.jpg"],
+      "rating": 4.3,
+      "colors": ["Black", "White"],
+      "sizes": ["All Size"],
+      "description": "Topi casual.",
+      "specs_material": "Cotton",
+      "shipping_returns": "2-3 hari.",
+      "reviews": [{ "name": "Rudi", "rating": 4, "comment": "Simple." }]
+    },
+    {
+      "id": 14,
+      "name": "Travel Duffel Bag",
+      "category": "Bag",
+      "price": 349000,
+      "images": ["/images/travel-duffel-bag.jpg"],
+      "rating": 4.7,
+      "colors": ["Grey", "Black"],
+      "sizes": ["All Size"],
+      "description": "Tas travel besar.",
+      "specs_material": "Nylon",
+      "shipping_returns": "3-5 hari.",
+      "reviews": [{ "name": "Fajar", "rating": 5, "comment": "Muat banyak!" }]
+    },
+    {
+      "id": 15,
+      "name": "Slip On Shoes",
+      "category": "Shoes",
+      "price": 219000,
+      "images": ["/images/slip-on-shoes.jpg"],
+      "rating": 4.4,
+      "colors": ["Black", "Navy"],
+      "sizes": ["40", "41", "42"],
+      "description": "Sepatu slip on praktis.",
+      "specs_material": "Canvas",
+      "shipping_returns": "2-4 hari.",
+      "reviews": [{ "name": "Ilham", "rating": 4, "comment": "Praktis." }]
+    }
+  ]
+}
