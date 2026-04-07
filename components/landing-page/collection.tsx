@@ -1,24 +1,25 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const collections = [
   {
     id: 1,
     title: 'Wanita',
     subtitle: 'Tampil beda dan nyaman untuk gaya harianmu.',
-    image: '/images/women.jpg', 
+    image: '/images/women.webp', 
   },
   {
     id: 2,
     title: 'Pria',
     subtitle: 'Potongan rapi yang asik buat gaya kasual.',
-    image: '/images/men.jpg', 
+    image: '/images/men.webp', 
   },
   {
     id: 3,
     title: 'Aksesoris',
     subtitle: 'Pelengkap gaya yang bikin penampilan makin keren.',
-    image: '/images/accessories.jpg', 
+    image: '/images/accessories.webp', 
   },
 ];
 
@@ -38,10 +39,12 @@ export default function Collections() {
           <div className="h-1 w-16 bg-yellow-600 mt-2 rounded-full"></div>
         </div>
         
+        <Link href="/collections">
         <button className="text-yellow-600 font-bold text-sm tracking-wider flex items-center gap-2 hover:text-yellow-600 transition-colors">
           Lihat Semua 
           <span className="text-lg leading-none">&rarr;</span>
         </button>
+        </Link>
       </div>
 
       {/* Grid Koleksi */}
@@ -71,9 +74,11 @@ export default function Collections() {
 
             {/* Overlay Hover "Explore" (Muncul saat di hover) */}
             <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-30">
+             <Link href="/collections">
               <span className="text-white border-2 border-white px-8 py-2 rounded-full text-sm font-semibold tracking-widest uppercase transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
                 Explore
               </span>
+             </Link>
             </div>
           </div>
         ))}

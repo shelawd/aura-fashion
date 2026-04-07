@@ -8,7 +8,7 @@ export default function Hero() {
       {/* Full Background Image */}
       <div className="absolute inset-0 z-0">
         <Image 
-          src="/images/hero-image.jpg" 
+          src="/images/hero-image.webp" 
           alt="Woman in white shirt"
           fill
           className="object-cover object-top"
@@ -33,7 +33,7 @@ export default function Hero() {
           </p>
           
           <Link 
-            href="/collections/simplicity" 
+            href="/collections" 
             className="inline-block bg-white text-black px-8 py-4 rounded-lg font-medium hover:bg-gray-100 transition-all transform hover:scale-105"
           >
             Shop Collection

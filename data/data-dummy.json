@@ -28,9 +28,9 @@
       "category": "Men",
       "price": 129000,
       "images": [
-        "/images/classic-shirt-1.jpg",
-        "/images/classic-shirt-2.jpg",
-        "/images/classic-shirt-3.jpg"
+        "/images/classic-shirt-1.webp",
+        "/images/classic-shirt-2.webp",
+        "/images/classic-shirt-3.webp"
       ],
       "rating": 4.5,
       "colors": [
@@ -66,7 +66,7 @@
       "category": "Women",
       "price": 249000,
       "images": [
-        "/images/floral-summer-skirt.jpg"
+        "/images/floral-summer-skirt.webp"
       ],
       "rating": 4.7,
       "colors": [
@@ -95,9 +95,9 @@
       "category": "Bag",
       "price": 319000,
       "images": [
-        "/images/letter-bag-1.jpg",
-        "/images/letter-bag-2.jpg",
-        "/images/letter-bag-3.jpg"
+        "/images/letter-bag-1.webp",
+        "/images/letter-bag-2.webp",
+        "/images/letter-bag-3.webp"
       ],
       "rating": 4.6,
       "colors": [
@@ -124,7 +124,7 @@
       "category": "Shoes",
       "price": 499000,
       "images": [
-        "/images/running-sneakers.jpg"
+        "/images/running-sneakers.webp"
       ],
       "rating": 4.8,
       "colors": [
@@ -154,7 +154,7 @@
       "category": "Men",
       "price": 379000,
       "images": [
-        "/images/denim-jacket.jpg"
+        "/images/denim-jacket.webp"
       ],
       "rating": 4.4,
       "colors": [
@@ -182,7 +182,7 @@
       "category": "Women",
       "price": 289000,
       "images": [
-        "/images/high-heels.jpg"
+        "/images/high-heels.webp"
       ],
       "rating": 4.6,
       "colors": [
@@ -212,7 +212,7 @@
       "category": "Men",
       "price": 229000,
       "images": [
-        "/images/casual-hoodie.jpg"
+        "/images/casual-hoodie.webp"
       ],
       "rating": 4.5,
       "colors": [
@@ -241,7 +241,7 @@
       "category": "Bag",
       "price": 199000,
       "images": [
-        "/images/mini-backpack.jpg"
+        "/images/mini-backpack.webp"
       ],
       "rating": 4.3,
       "colors": [
@@ -268,7 +268,7 @@
       "category": "Accessories",
       "price": 99000,
       "images": [
-        "/images/silver-necklace.jpg"
+        "/images/silver-necklace.webp"
       ],
       "rating": 4.7,
       "colors": [
@@ -294,7 +294,7 @@
       "category": "Shoes",
       "price": 159000,
       "images": [
-        "/images/casual-sandal.jpg"
+        "/images/casual-sandal.webp"
       ],
       "rating": 4.2,
       "colors": [
@@ -324,8 +324,8 @@
       "category": "Men",
       "price": 199000,
       "images": [
-        "/images/formal-shirt-slim-fit-1.jpg",
-        "/images/formal-shirt-slim-fit-2.jpg"
+        "/images/formal-shirt-slim-fit-1.webp",
+        "/images/formal-shirt-slim-fit-2.webp"
       ],
       "rating": 4.6,
       "colors": [
@@ -355,10 +355,10 @@
       "category": "Women",
       "price": 179000,
       "images": [
-        "/images/pleated-skirt-1.jpg", 
-        "/images/pleated-skirt-2.jpg", 
-        "/images/pleated-skirt-3.jpg", 
-        "/images/pleated-skirt-4.jpg"
+        "/images/pleated-skirt-1.webp", 
+        "/images/pleated-skirt-2.webp", 
+        "/images/pleated-skirt-3.webp", 
+        "/images/pleated-skirt-4.webp"
       ],
       "rating": 4.5,
       "colors": ["Black", "Beige"],
@@ -373,7 +373,7 @@
       "name": "Baseball Cap",
       "category": "Accessories",
       "price": 89000,
-      "images": ["/images/baseball-cap.jpg"],
+      "images": ["/images/baseball-cap.webp"],
       "rating": 4.3,
       "colors": ["Black", "White"],
       "sizes": ["All Size"],
@@ -387,7 +387,7 @@
       "name": "Travel Duffel Bag",
       "category": "Bag",
       "price": 349000,
-      "images": ["/images/travel-duffel-bag.jpg"],
+      "images": ["/images/travel-duffel-bag.webp"],
       "rating": 4.7,
       "colors": ["Grey", "Black"],
       "sizes": ["All Size"],
@@ -401,7 +401,7 @@
       "name": "Slip On Shoes",
       "category": "Shoes",
       "price": 219000,
-      "images": ["/images/slip-on-shoes.jpg"],
+      "images": ["/images/slip-on-shoes.webp"],
       "rating": 4.4,
       "colors": ["Black", "Navy"],
       "sizes": ["40", "41", "42"],

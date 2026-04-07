@@ -304,7 +304,7 @@ export default function ProductDetails() {
             <a href={`/collections/${item.id}`} key={item.id} className="group flex flex-col cursor-pointer">
               <div className="relative aspect-[3/4] bg-[#e8e8e8] w-full rounded-md overflow-hidden mb-4">
                 <Image 
-                  src={item.images[0] || '/images/product.jpg'}
+                  src={item.images[0] || '/images/product.webp'}
                   alt={item.name}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"

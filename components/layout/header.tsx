@@ -32,7 +32,7 @@ export default function Header() {
 
         {/* Center-Left: Navigation */}
         <nav className="hidden md:flex items-center gap-8">
-          {['Shop', 'Men', 'Women', 'New Arrivals', 'Collections'].map((item) => (
+          {['Collections'].map((item) => (
             <Link 
               key={item} 
               href={`/${item.toLowerCase().replace(' ', '-')}`}

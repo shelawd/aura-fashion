@@ -304,7 +304,7 @@ export default function CheckoutPage() {
                   <div key={idx} className="flex gap-4">
                     <div className="relative h-24 w-20 bg-slate-100 rounded">
                       <Image 
-                        src={item.image || "/images/product.jpg"} 
+                        src={item.image || "/images/product.webp"} 
                         alt={item.name} 
                         fill 
                         className="object-cover rounded"

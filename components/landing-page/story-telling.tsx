@@ -16,7 +16,7 @@ export default function StoryTelling() {
               
               <div className="relative z-10 w-[300px] md:w-[400px] lg:w-[450px] aspect-[4/5] bg-[#222]">
                 <Image
-                  src="/images/story-telling.jpg"
+                  src="/images/story-telling.webp"
                   alt="Story telling model"
                   fill
                   className="object-cover"

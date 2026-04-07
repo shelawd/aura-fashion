@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 
 const products = [
   {
@@ -7,28 +8,28 @@ const products = [
     name: 'Dress',
     details: 'Unisex • Slate Gray',
     price: '$85.00',
-    image: '/images/dress.jpg',
+    image: '/images/dress.webp',
   },
   {
     id: 2,
     name: 'Jacket',
     details: 'Unisex • Raw Indigo',
     price: '$120.00',
-    image: '/images/jacket-1.jpg',
+    image: '/images/jacket-1.webp',
   },
   {
     id: 3,
     name: 'Jeans Women',
     details: 'Organic Cotton • White',
     price: '$45.00',
-    image: '/images/jeans-women.jpg',
+    image: '/images/jeans-women.webp',
   },
   {
     id: 4,
     name: 'Skirt',
     details: 'Waterproof • Sand',
     price: '$210.00',
-    image: '/images/skirt-2.jpg',
+    image: '/images/skirt-2.webp',
   }
 ];
 
@@ -48,10 +49,12 @@ export default function NewArrivals() {
             <div className="h-1 w-16 bg-yellow-600 mt-2 rounded-full"></div>
           </div>
           
-          <button className="text-yellow-600 font-bold text-sm tracking-wider flex items-center gap-2 hover:text-yellow-600 transition-colors">
-          Lihat Semua 
-          <span className="text-lg leading-none">&rarr;</span>
-        </button>
+          <Link href="/collections">    
+            <button className="text-yellow-600 font-bold text-sm tracking-wider flex items-center gap-2 hover:text-yellow-600 transition-colors">
+              Lihat Semua 
+              <span className="text-lg leading-none">&rarr;</span>
+            </button>
+          </Link>
         </div>
 
         {/* Product Grid */}
